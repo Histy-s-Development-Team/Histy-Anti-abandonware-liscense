@@ -1,0 +1,156 @@
+Histy's Anti-Abandonware Mod Protection License 1.0
+SPDX identifier: LicenseRef-Anit-Abandonware-Mod-Protection-Liscense-1.0
+
+Copyright (c) 2026 Histy (the "Licensor")
+
+This license gives you permission to use, study, change and share the software provided, on the conditions below. It is a source-available license, not
+an "open source" license as defined by the Open Source Initiative, because it
+restricts commercial use.
+
+
+1. Definitions
+
+"Software" means the source code, compiled files, assets and documentation
+that the Licensor publishes under this license.
+
+"Official Project" means the source repository and release pages the Licensor
+maintains for the Software.
+
+"Derivative" means any modified version, fork, port or other work that
+contains or is based on the Software or a substantial part of it. A modpack,
+server or other collection that includes unmodified official release files of
+the Software, alongside other works, is not a Derivative.
+
+"Distribute" means to make a copy available to anyone else, in source or
+compiled form, by any means.
+
+"Publish a Derivative as a Release" means to Distribute a compiled, playable
+build of a Derivative, or to list a Derivative as its own project on a mod
+hosting site (such as CurseForge or Modrinth) or similar distribution channel.
+
+"Commercial Benefit" means money or anything else of monetary value received
+in connection with a Derivative. This includes selling it or access to it;
+paywalls, early access or exclusive tiers; subscriptions; advertising or
+payout and reward programs attached to its download pages or listings; and
+donations requested for it.
+
+
+2. What you may do
+
+Subject to the conditions of this license, the Licensor grants you a
+worldwide, royalty-free, non-exclusive license to:
+
+  a. use, run and copy the Software;
+  b. include unmodified official release files of the Software in modpacks
+     and servers, including modpacks hosted on sites that run reward
+     programs that do not violate the guidelines of the provided software;
+  c. modify the Software and build it for your own use;
+  d. Distribute the source code of a Derivative, for example as a public
+     fork or a pull request to the Official Project, under section 4.
+
+
+3. Publishing Derivatives as Releases
+
+You may not Publish a Derivative as a Release, unless:
+
+  a. the Licensor has given you written permission; or
+  b. the Software is Abandoned, as described in section 6.
+
+Section 2(d) still lets you share a Derivative's source code at any time.
+
+
+4. Derivatives must stay source-available
+
+If you Distribute a Derivative in any form, you must:
+
+  a. make its complete source code publicly available, free of charge, for as
+     long as you Distribute it, in a form others can build from;
+  b. license the Derivative under this license, with no added restrictions;
+  c. keep all copyright and license notices, and include a copy of this
+     license;
+  d. state clearly that you changed the Software, and roughly what changed.
+
+You may not Distribute a Derivative in compiled form only, or under terms
+that keep its source closed.
+
+
+5. No profiting from Derivatives
+
+You may not receive Commercial Benefit from a Derivative.
+
+Exception for videos and other creative works: you may make and monetize
+videos, streams, reviews, showcases, tutorials, screenshots, artwork and
+other creative or audiovisual works that show or discuss the Software or a
+Derivative, for viewing by others. This exception does not let you charge
+for, or put behind a paywall, access to the Software or a Derivative itself.
+
+This section limits only what you may do. It does not limit the Licensor.
+
+
+6. Abandonment
+
+The Software is "Abandoned" when one year (365 days) has passed with no
+Activity in the Official Project. "Activity" means any of:
+
+  a. a commit pushed to, or a pull request merged into, the Official
+     Project's main branch;
+  b. a new official release of the Software.
+
+While the Software is Abandoned, section 3 does not apply, and anyone may
+Publish a Derivative as a Release, provided that:
+
+  a. sections 4 and 5 are followed;
+  b. the Derivative uses a different name, and does not suggest that it is
+     the official project or endorsed by the Licensor;
+  c. its listing and documentation credit the Software and the Licensor, and
+     link to the Official Project.
+
+A Derivative first Published as a Release while the Software was Abandoned
+may continue to be published and updated under this license even if Activity
+later resumes.
+
+
+7. Names
+
+This license does not grant rights to the Licensor's name or the name "Dodge
+Unification", except to credit the Software as required above. You may not
+use them to suggest endorsement of a Derivative.
+
+
+8. Other works
+
+This license covers only the Licensor's own work. Minecraft, NeoForge, Combat
+Roll, Bosses'Rise, Attributification, Effectification and any other works the
+Software works with are under their own licenses and terms, including the
+Minecraft EULA and Minecraft Usage Guidelines. Nothing in this license grants
+rights to them.
+
+
+9. Contributions
+
+Unless the Liscensor's explicit permission is given, Anything you contribute to
+the Official Project is licensed under this license.
+
+
+10. Termination
+
+If you break this license, your rights under it end automatically. If you
+stop the violation within 30 days of being notified of it by the Licensor,
+and this is the first time the Licensor has notified you, your rights are
+restored.
+
+
+11. Other terms
+
+The Licensor may offer the Software under other terms in separate
+agreements. This license does not affect those.
+
+
+12. No warranty, no liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+LICENSOR OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
